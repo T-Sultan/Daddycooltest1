@@ -1,0 +1,401 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap');
+
+:root {
+  --steel-black: #1b1b1b;
+  --dark-grey: #2a2a2a;
+  --industrial-yellow: #f5a623;
+  --metal-grey: #bfbfbf;
+  --pure-white: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Oswald', sans-serif;
+  background: var(--steel-black);
+  color: var(--pure-white);
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 60px;
+  background: var(--dark-grey);
+}
+
+.header nav a {
+  margin-left: 25px;
+  color: var(--pure-white);
+  text-decoration: none;
+}
+
+.header .cta {
+  color: var(--industrial-yellow);
+}
+
+/* Hero */
+.hero {
+  height: 90vh;
+  background: linear-gradient(rgba(0,0,0,.7), rgba(0,0,0,.7)),
+              url("../images/hero-welding.jpg") center/cover;
+  display: flex;
+  align-items: center;
+  padding: 60px;
+}
+
+.hero h1 {
+  font-size: 3.5rem;
+}
+
+.hero p {
+  margin: 20px 0;
+  color: var(--metal-grey);
+}
+
+.btn {
+  padding: 15px 30px;
+  margin-right: 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.primary {
+  background: var(--industrial-yellow);
+  color: #000;
+}
+
+.outline {
+  border: 2px solid var(--industrial-yellow);
+  color: var(--industrial-yellow);
+}
+
+/* Services */
+.services-preview {
+  padding: 80px 60px;
+  text-align: center;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+  gap: 40px;
+  margin-top: 50px;
+}
+
+.service-card {
+  background: var(--dark-grey);
+  padding: 40px;
+}
+
+.service-card i {
+  font-size: 40px;
+  color: var(--industrial-yellow);
+  margin-bottom: 20px;
+}
+
+/* Footer */
+.footer {
+  padding: 30px;
+  text-align: center;
+  background: #111;
+}
+
+
+.page-hero {
+  padding: 120px 60px;
+  background: var(--dark-grey);
+  text-align: center;
+}
+
+.about-content {
+  padding: 80px 60px;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 60px;
+}
+
+.about-stats {
+  display: grid;
+  gap: 30px;
+}
+
+.stat {
+  background: var(--dark-grey);
+  padding: 30px;
+  text-align: center;
+}
+
+.stat i {
+  font-size: 36px;
+  color: var(--industrial-yellow);
+  margin-bottom: 15px;
+}
+
+.services-list {
+  padding: 80px 60px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 40px;
+}
+
+/* Project Filters */
+.project-filters {
+  padding: 40px 60px;
+  text-align: center;
+}
+
+.project-filters button {
+  background: transparent;
+  border: 2px solid var(--industrial-yellow);
+  color: var(--industrial-yellow);
+  padding: 10px 20px;
+  margin: 10px;
+  cursor: pointer;
+}
+
+.project-filters .active {
+  background: var(--industrial-yellow);
+  color: #000;
+}
+
+/* Projects Grid */
+.projects-grid {
+  padding: 60px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.project-card {
+  position: relative;
+  overflow: hidden;
+  background: #000;
+}
+
+.project-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .4s ease;
+}
+
+.project-card:hover img {
+  transform: scale(1.1);
+}
+
+.project-card .overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity .4s ease;
+}
+
+.project-card:hover .overlay {
+  opacity: 1;
+}
+
+.project-card h3 {
+  color: var(--industrial-yellow);
+}
+
+
+/* Contact Section */
+.contact-section {
+  padding: 80px 60px;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 60px;
+}
+
+.contact-form {
+  background: var(--dark-grey);
+  padding: 40px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 15px;
+  margin-bottom: 20px;
+  border: none;
+  outline: none;
+}
+
+.contact-form textarea {
+  min-height: 140px;
+}
+
+.form-msg {
+  margin-top: 10px;
+  color: var(--industrial-yellow);
+}
+
+.contact-info {
+  background: #111;
+  padding: 40px;
+}
+
+.contact-info p {
+  margin: 15px 0;
+}
+
+.contact-info i {
+  color: var(--industrial-yellow);
+  margin-right: 10px;
+}
+
+.whatsapp {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 15px 20px;
+  background: #25D366;
+  color: #000;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 1024px) {
+  .header {
+    padding: 20px 30px;
+  }
+
+  .hero h1 {
+    font-size: 2.8rem;
+  }
+}
+
+@media (max-width: 768px) {
+  nav {
+    display: none;
+  }
+
+  .hero {
+    padding: 40px;
+    text-align: center;
+  }
+
+  .hero h1 {
+    font-size: 2.3rem;
+  }
+
+  .hero-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .about-content,
+  .contact-section {
+    grid-template-columns: 1fr;
+  }
+
+  .projects-grid,
+  .services-list {
+    padding: 40px 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .page-hero {
+    padding: 80px 20px;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
